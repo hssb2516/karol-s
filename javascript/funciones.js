@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const botonRespuesta = document.getElementById("respuesta");
     const mensajeRespuesta = document.getElementById("mensajeRespuesta");
     botonRespuesta?.addEventListener("click", () => {
-        if (mensajeRespuesta) mensajeRespuesta.textContent = "💚 Que tomaste la mejor decision de tu vida 💙";
+        if (mensajeRespuesta) mensajeRespuesta.textContent = "💚 Que te di el privilegio de estar con el mejor 💙";
         for (let i = 0; i < 18; i++) {
             window.setTimeout(crearCorazon, i * 100);
         }
